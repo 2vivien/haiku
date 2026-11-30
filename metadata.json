@@ -1,0 +1,6 @@
+{
+  "name": "Mascotte Studio",
+  "description": "Générateur déterministe d'avatars mascotte façon Snoovatar avec moteur SVG pur, API image SVG/PNG et studio de personnalisation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
