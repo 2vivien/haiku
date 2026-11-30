@@ -18,7 +18,7 @@ export function Gallery() {
       <div className="flex items-center justify-between gap-4">
         <div>
           <h2 className="text-lg font-semibold text-[#FAF5E8]">Galerie haïku</h2>
-          <p className="text-xs text-[#A99F8E]">24 graines poétiques déterministes prêtes à charger dans Haikuu.</p>
+          <p className="text-xs text-[#A99F8E]">24 graines poétiques déterministes prêtes à charger dans Haïku.</p>
         </div>
         <button type="button" onClick={regenerateGallery}
           className="h-9 px-4 rounded-lg bg-[#181613] hover:bg-[#24201B] border border-[#2D2822] text-xs font-semibold text-[#FAF5E8] inline-flex items-center gap-2 whitespace-nowrap shrink-0 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FF9F1C]">

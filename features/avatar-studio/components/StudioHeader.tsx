@@ -11,7 +11,7 @@ export function StudioHeader() {
     <header className="border-b border-[#2D2822] bg-[#11100E]">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-8">
         <a href="#studio" className="text-lg font-bold tracking-tight text-[#FAF5E8] whitespace-nowrap shrink-0">
-          Haikuu
+          Haïku
         </a>
         <nav aria-label="Navigation principale" className="hidden md:flex items-center gap-6 text-sm font-medium text-[#A99F8E]">
           <a href="#studio" className="hover:text-[#FAF5E8] transition-colors whitespace-nowrap shrink-0">Personnaliser</a>
